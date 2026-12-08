@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#356AE6"><title>AI Student Assistant</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar"><a class="brand" href="#dashboard" aria-label="AI Student Assistant dashboard"><span class="brand-mark">A</span><span>Study<span class="brand-accent">AI</span></span></a>
+    <nav class="side-nav" aria-label="Primary navigation">
+      <a href="#dashboard" data-route="dashboard"><span>⌂</span><b>Dashboard</b></a><a href="#notes" data-route="notes"><span>▤</span><b>Study Notes</b></a><a href="#quiz" data-route="quiz"><span>◎</span><b>Quiz Generator</b></a><a href="#planner" data-route="planner"><span>▦</span><b>Study Planner</b></a><a href="#tasks" data-route="tasks"><span>✓</span><b>To-do List</b></a>
+    </nav><a class="profile-link" href="#profile" data-route="profile"><span class="avatar" id="nav-avatar">S</span><span><b id="nav-name">Student</b><small>View profile</small></span></a>
+  </aside>
+  <main class="main-content"><header class="topbar"><button class="icon-button mobile-menu" id="menu-button" aria-label="Open navigation">☰</button><div><p class="eyebrow" id="current-date"></p><h1 id="page-title">Dashboard</h1></div><a class="top-avatar avatar" href="#profile" data-route="profile" id="top-avatar">S</a></header><section id="app" aria-live="polite"></section></main>
+  <nav class="mobile-nav" aria-label="Mobile navigation"><a href="#dashboard" data-route="dashboard"><span>⌂</span><small>Dashboard</small></a><a href="#notes" data-route="notes"><span>▤</span><small>Notes</small></a><a href="#quiz" data-route="quiz"><span>◎</span><small>Quiz</small></a><a href="#planner" data-route="planner"><span>▦</span><small>Planner</small></a><a href="#tasks" data-route="tasks"><span>✓</span><small>Tasks</small></a></nav>
+</div>
+<div class="toast-region" id="toast-region" aria-live="polite"></div>
+<script type="module" src="assets/js/app.js"></script>
+</body></html>

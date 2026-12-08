@@ -1,0 +1,13 @@
+package com.example.aistudentassistant;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class AiStudentAssistantApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(AiStudentAssistantApplication.class, args);
+	}
+
+}
